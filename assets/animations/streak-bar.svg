@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="114" viewBox="0 0 1200 114" role="img" aria-label="Contribution Streak (Last 365 Days)">
+  <rect width="1200" height="114" fill="#FFFFFF"/>
+  <rect x="24" y="8" width="1152" height="96" rx="18" fill="#FFFFFF" stroke="#E4D7FA" stroke-width="1.5"/>
+  <rect x="38" y="8.8" width="1124" height="3.2" rx="1.6" fill="#EDE2FF"/>
+  <line x1="408" y1="26" x2="408" y2="88" stroke="#EDE2FF" stroke-width="1.5"/>
+  <line x1="792" y1="26" x2="792" y2="88" stroke="#EDE2FF" stroke-width="1.5"/>
+  <text x="216" y="48" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="30" font-weight="800" fill="#4C1D95">81</text>
+  <text x="216" y="69" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#241747">Contributions (Last 365d)</text>
+  <text x="216" y="87" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#6B5B83">2025-12-28 – 2026-12-30</text>
+  <circle cx="576" cy="54" r="29" fill="none" stroke="#EDE2FF" stroke-width="4.5"/>
+  <circle cx="576" cy="54" r="29" fill="none" stroke="#6D28D9" stroke-width="4.5" stroke-dasharray="182.2" stroke-dashoffset="167.6" stroke-linecap="round" transform="rotate(-90 576 54)"/>
+  <text x="576" y="61" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="24" font-weight="800" fill="#4C1D95">0</text>
+  <text x="626" y="51" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#241747">Current Streak</text>
+  <text x="626" y="69" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="500" fill="#6B5B83">Days in a row</text>
+  <text x="984" y="48" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="30" font-weight="800" fill="#4C1D95">4</text>
+  <text x="984" y="69" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#241747">Longest Streak (1Y)</text>
+  <text x="984" y="87" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#6B5B83">2026-11-20 – 2026-11-23</text>
+  <line data-outer="1" x1="0.75" y1="0" x2="0.75" y2="114" stroke="#E4D7FA" stroke-width="1.5"/>
+  <line data-outer="1" x1="1199.25" y1="0" x2="1199.25" y2="114" stroke="#E4D7FA" stroke-width="1.5"/>
+</svg>

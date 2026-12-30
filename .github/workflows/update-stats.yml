@@ -1,0 +1,56 @@
+name: Update GitHub Stats SVGs
+
+on:
+  push:
+    branches:
+      - main
+      - master
+    paths-ignore:
+      - "assets/animations/github-stats-card.svg"
+      - "assets/animations/top-langs-card.svg"
+      - "assets/animations/stats-row.svg"
+      - "assets/animations/streak-bar.svg"
+      - "assets/animations/contribution-city.svg"
+      - "assets/animations/contribution-snake-box.svg"
+      - "assets/animations/contribution-snake-raw.svg"
+      - "assets/banners/readme-canvas.svg"
+      - "assets/banners/readme-canvas-bottom.svg"
+  schedule:
+    - cron: "0 */6 * * *"
+  repository_dispatch:
+    types: [repo-updated]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-stats:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install Pillow for canvas rebuild
+        run: pip install pillow
+
+      - name: Generate real GitHub Stats, Languages & Contribution City SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USER: Underwaterbet023
+        run: |
+          python .github/scripts/update_stats.py
+          python .github/scripts/build_readme_canvas.py
+
+      - name: Commit updated stats, city & full portrait canvas if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/animations/github-stats-card.svg assets/animations/top-langs-card.svg assets/animations/stats-row.svg assets/animations/streak-bar.svg assets/animations/contribution-city.svg assets/animations/contribution-snake-box.svg assets/animations/contribution-snake-raw.svg assets/banners/readme-canvas.svg assets/banners/readme-canvas-bottom.svg
+          git diff --staged --quiet || (git commit -m "chore: update real GitHub stats, contribution city and portrait canvas" && git push)

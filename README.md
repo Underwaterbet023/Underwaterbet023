@@ -1,38 +1,7 @@
-# 👋 Hi, I'm Sanskar Kumar  
+<!-- ===================================================================== -->
+<!--   SANSKAR KUMAR — INTERACTIVE WHITE & LAVENDER PORTFOLIO CANVAS       -->
+<!--   Repository: Underwaterbet023/Underwaterbet023                       -->
+<!--   Every card link works + every animation & stat updates live!        -->
+<!-- ===================================================================== -->
 
-### 🎓 CSE student at Gautam Buddha University, Greater Noida  
-📊 Currently exploring Machine Learning and Data Analytics  
-💻 Passionate about solving problems through code and learning by building  
-📈 Focused on Python, data visualization, model building, and clean code practices  
-🛠️ Always improving, one commit at a time  
-🌱 Open to collaboration and project ideas  
-
----
-
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/rajputsanskar55) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sanskar-kumar-65162a2b5/) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/kumarsanskar52515) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:kumarsanskar52515@gmail.com)
-
-# 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
-
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Underwaterbet023&show_icons=true&bg_color=0d1117,cc0000,440000&title_color=ffffff&text_color=ffffff&icon_color=ff4d4d&border_radius=10&count_private=true&include_all_commits=true) 
-<br/>
-
-![](https://streak-stats.demolab.com?user=Underwaterbet023&background=330000&&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ffffff&sideLabels=ffffff&dates=dddddd&border_radius=12) 
-<br/>
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Underwaterbet023&layout=compact&bg_color=0d1117,cc0000,440000&title_color=ffffff&text_color=ffffff&border_radius=10) 
-
-
-## 🐍 Snake eating my GitHub contributions
-
-![GitHub Snake Animation](https://raw.githubusercontent.com/Underwaterbet023/Underwaterbet023/output/github-contribution-grid-snake.svg)
-
----
-
-### ✍️ Random Dev Quote
-
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-
+<p align="center"><img src="assets/banners/readme-canvas-top.svg" width="100%" alt="Sanskar Kumar — Anime Developer Hero Banner & About Me"/><img src="assets/animations/about-me-animated.gif" width="100%" alt="About Me — Sanskar Kumar, Integrated B.Tech–M.Tech in CSE, live animated Octocat illustration, and Research Interests"/><img src="assets/animations/tech-stack-background.svg" width="100%" alt="Tech Stack — Languages, Frameworks & Developer Tools"/><img src="assets/animations/tech-stack-live-rail.gif" width="100%" alt="Animated Technology Stack: JavaScript, Python, Node.js, React, VS Code, GitHub, Git, HTML5, CSS3, Firebase, JetBrains"/><img src="assets/animations/header-projects.svg" width="100%" alt="Research & Projects — Academic Research · AI for Science · Geospatial Intelligence"/><a href="https://github.com/Underwaterbet023/CRCL-NET"><img src="assets/animations/card-crclnet.svg" width="33.3%" alt="CRCL-NET — AI for Protein Engineering (Research)"/></a><a href="https://github.com/Underwaterbet023/HIGDSS"><img src="assets/animations/card-higdss.svg" width="33.4%" alt="HIGDSS — Hydrological Intelligence & Groundwater Decision Support System"/></a><a href="https://github.com/Underwaterbet023/RUSLE_Soil_Erosion"><img src="assets/animations/card-geoai.svg" width="33.3%" alt="GeoAI for Watersheds (SIH26015) — Geospatial intelligence & ML"/></a><img src="assets/banners/readme-canvas-mid.svg" width="100%" alt="Developer World (Research · Build · Deploy) & GitHub Stats Header"/><img src="assets/animations/stats-row.svg" width="100%" alt="Real Public GitHub Account Statistics & Top Languages (auto-updated via GitHub Actions)"/><img src="assets/animations/streak-bar.svg" width="100%" alt="Real 365-Day Contribution Streak (auto-updated via GitHub Actions)"/><img src="assets/animations/contribution-city.svg" width="100%" alt="Purple 3D Isometric GitHub Contribution City (auto-updated via GitHub Actions)"/><img src="assets/animations/contribution-snake-box.svg" width="100%" alt="Live Animated Purple Contribution Snake (auto-updated via GitHub Actions)"/><img src="assets/animations/header-connect.svg" width="100%" alt="Connect with Me — Let's collaborate, discuss research or build something impactful!"/><a href="https://github.com/Underwaterbet023"><img src="assets/animations/social-github.svg" width="25%" alt="GitHub — @Underwaterbet023"/></a><a href="https://www.linkedin.com/in/sanskar-kumar-65162a2b5/"><img src="assets/animations/social-linkedin.svg" width="25%" alt="LinkedIn — /in/sanskar-kumar-65162a2b5"/></a><a href="https://instagram.com/rajputsanskar55"><img src="assets/animations/social-instagram.svg" width="25%" alt="Instagram — @rajputsanskar55"/></a><a href="mailto:kumarsanskar52515@gmail.com"><img src="assets/animations/social-email.svg" width="25%" alt="Email — kumarsanskar52515@gmail.com"/></a><img src="assets/animations/footer-banner.svg" width="100%" alt="CODE FOR IMPACT — Research for a Better Tomorrow"/></p>

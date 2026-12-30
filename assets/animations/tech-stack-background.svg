@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="82" viewBox="0 0 1200 82" role="img" aria-label="Tech Stack — Languages, Frameworks &amp; Developer Tools">
+  <defs>
+    <linearGradient id="tsBg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F7F2FF"/>
+      <stop offset="55%" stop-color="#FCFAFF"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="tsIcon" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#9333EA"/>
+      <stop offset="100%" stop-color="#6D28D9"/>
+    </linearGradient>
+    <filter id="tsShadow" x="-1%" y="-12%" width="102%" height="130%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#6D28D9" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+  <!-- Pure white outer canvas matching continuous portfolio -->
+  <rect width="1200" height="82" fill="#FFFFFF"/>
+  <!-- Rounded header composition -->
+  <rect x="24" y="14" width="1152" height="58" rx="16" fill="url(#tsBg)" stroke="#E4D7FA" stroke-width="1.4" filter="url(#tsShadow)"/>
+  <!-- Subtle lavender corner accent -->
+  <circle cx="1146" cy="43" r="18" fill="#F3EDFF" opacity="0.65"/>
+  <circle cx="1146" cy="43" r="7" fill="#EDE2FF" opacity="0.8"/>
+  <!-- Purple code icon container -->
+  <rect x="38" y="23" width="40" height="40" rx="11" fill="url(#tsIcon)"/>
+  <g fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="52,36 46,43 52,50"/>
+    <polyline points="64,36 70,43 64,50"/>
+    <line x1="60" y1="34" x2="56" y2="52"/>
+  </g>
+  <!-- Bold purple heading & subtitle -->
+  <text x="92" y="46" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#4C1D95" letter-spacing="-0.2">Tech Stack</text>
+  <text x="92" y="63" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#6B5B83">Languages, Frameworks &amp; Developer Tools</text>
+  <!-- Subtle purple accent bar at bottom-left -->
+  <rect x="38" y="70" width="128" height="2" rx="1" fill="#6D28D9" opacity="0.42"/>
+  <line x1="0.75" y1="0" x2="0.75" y2="82" stroke="#E4D7FA" stroke-width="1.5"/>
+  <line x1="1199.25" y1="0" x2="1199.25" y2="82" stroke="#E4D7FA" stroke-width="1.5"/>
+</svg>

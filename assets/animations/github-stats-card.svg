@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="224" viewBox="0 0 580 224" role="img" aria-label="Public GitHub Statistics for Underwaterbet023">
+  <rect x="2" y="2" width="576" height="220" rx="18" fill="#FFFFFF" stroke="#E0D2F8" stroke-width="1.8"/>
+  <rect x="2" y="2" width="576" height="5" rx="2.5" fill="#EDE2FF"/>
+  <text x="24" y="38" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#4C1D95">Public Account Statistics</text>
+  <rect x="448" y="20" width="110" height="22" rx="11" fill="#F1EAFE"/>
+  <text x="503" y="35" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#7C3AED">Underwaterbet023</text>
+  <line x1="22" y1="52" x2="558" y2="52" stroke="#EDE2FF" stroke-width="1.2"/>
+  
+    <rect x="22" y="66" width="170" height="60" rx="12" fill="#FAF7FF" stroke="#E0D2F8" stroke-width="1.2"/>
+    <text x="36" y="88" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#6B5B83">Public Repositories</text>
+    <text x="36" y="111" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#4C1D95">19</text>
+    <text x="178" y="110" text-anchor="end" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="600" fill="#8B7AA8">Owner repos</text>
+    <rect x="204" y="66" width="170" height="60" rx="12" fill="#FAF7FF" stroke="#E0D2F8" stroke-width="1.2"/>
+    <text x="218" y="88" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#6B5B83">Total Stars</text>
+    <text x="218" y="111" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#4C1D95">3</text>
+    <text x="360" y="110" text-anchor="end" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="600" fill="#8B7AA8">Public repos</text>
+    <rect x="386" y="66" width="170" height="60" rx="12" fill="#FAF7FF" stroke="#E0D2F8" stroke-width="1.2"/>
+    <text x="400" y="88" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#6B5B83">Public PRs</text>
+    <text x="400" y="111" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#4C1D95">1</text>
+    <text x="542" y="110" text-anchor="end" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="600" fill="#8B7AA8">Authored</text>
+    <rect x="22" y="138" width="170" height="60" rx="12" fill="#FAF7FF" stroke="#E0D2F8" stroke-width="1.2"/>
+    <text x="36" y="160" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#6B5B83">Public Issues</text>
+    <text x="36" y="183" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#4C1D95">0</text>
+    <text x="178" y="182" text-anchor="end" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="600" fill="#8B7AA8">Authored</text>
+    <rect x="204" y="138" width="170" height="60" rx="12" fill="#FAF7FF" stroke="#E0D2F8" stroke-width="1.2"/>
+    <text x="218" y="160" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#6B5B83">Followers</text>
+    <text x="218" y="183" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#4C1D95">6</text>
+    <text x="360" y="182" text-anchor="end" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="600" fill="#8B7AA8">0 forks</text>
+    <rect x="386" y="138" width="170" height="60" rx="12" fill="#FAF7FF" stroke="#E0D2F8" stroke-width="1.2"/>
+    <text x="400" y="160" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#6B5B83">Contributions (1Y)</text>
+    <text x="400" y="183" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#4C1D95">81</text>
+    <text x="542" y="182" text-anchor="end" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="600" fill="#8B7AA8">Last 365 days</text>
+  <text x="24" y="210" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="500" fill="#8B7AA8">Source: GitHub REST API (public data only) · Updated 2026-12-30 UTC</text>
+</svg>
