@@ -3,7 +3,7 @@
   <rect width="1200" height="244" fill="#FFFFFF"/>
   <g transform="translate(24, 10) scale(0.975)">
   <rect x="2" y="2" width="576" height="220" rx="18" fill="#FFFFFF" stroke="#E0D2F8" stroke-width="1.8"/>
-  <rect x="16.0" y="2.8" width="548.0" height="3.2" rx="1.6" fill="#EDE2FF"/>
+  <rect x="18" y="2.8" width="544" height="3.2" rx="1.6" fill="#EDE2FF"/>
   <text x="24" y="38" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#4C1D95">Public Account Statistics</text>
   <rect x="448" y="20" width="110" height="22" rx="11" fill="#F1EAFE"/>
   <text x="503" y="35" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#7C3AED">Underwaterbet023</text>
@@ -31,7 +31,7 @@
     <text x="360" y="182" text-anchor="end" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="600" fill="#8B7AA8">0 forks</text>
     <rect x="386" y="138" width="170" height="60" rx="12" fill="#FAF7FF" stroke="#E0D2F8" stroke-width="1.2"/>
     <text x="400" y="160" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#6B5B83">Contributions (1Y)</text>
-    <text x="400" y="183" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#4C1D95">81</text>
+    <text x="400" y="183" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#4C1D95">82</text>
     <text x="542" y="182" text-anchor="end" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="600" fill="#8B7AA8">Last 365 days</text>
   <text x="24" y="210" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="500" fill="#8B7AA8">Source: GitHub REST API (public data only) · Updated 2026-12-30 UTC</text>
 </g>
@@ -42,7 +42,7 @@
     </clipPath>
   </defs>
   <rect x="2" y="2" width="576" height="220" rx="18" fill="#FFFFFF" stroke="#E0D2F8" stroke-width="1.8"/>
-  <rect x="16.0" y="2.8" width="548.0" height="3.2" rx="1.6" fill="#EDE2FF"/>
+  <rect x="18" y="2.8" width="544" height="3.2" rx="1.6" fill="#EDE2FF"/>
   <text x="24" y="38" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#4C1D95">Top Languages</text>
   <text x="556" y="38" text-anchor="end" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#6B5B83">Public non-fork repos (by bytes)</text>
   <line x1="22" y1="52" x2="558" y2="52" stroke="#EDE2FF" stroke-width="1.2"/>
