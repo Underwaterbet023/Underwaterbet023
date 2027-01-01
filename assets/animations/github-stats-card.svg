@@ -9,11 +9,11 @@
   
     <rect x="22" y="66" width="170" height="60" rx="12" fill="#FAF7FF" stroke="#E0D2F8" stroke-width="1.2"/>
     <text x="36" y="88" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#6B5B83">Public Repositories</text>
-    <text x="36" y="111" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#4C1D95">19</text>
+    <text x="36" y="111" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#4C1D95">22</text>
     <text x="178" y="110" text-anchor="end" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="600" fill="#8B7AA8">Owner repos</text>
     <rect x="204" y="66" width="170" height="60" rx="12" fill="#FAF7FF" stroke="#E0D2F8" stroke-width="1.2"/>
     <text x="218" y="88" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#6B5B83">Total Stars</text>
-    <text x="218" y="111" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#4C1D95">3</text>
+    <text x="218" y="111" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#4C1D95">4</text>
     <text x="360" y="110" text-anchor="end" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="600" fill="#8B7AA8">Public repos</text>
     <rect x="386" y="66" width="170" height="60" rx="12" fill="#FAF7FF" stroke="#E0D2F8" stroke-width="1.2"/>
     <text x="400" y="88" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#6B5B83">Public PRs</text>
@@ -29,7 +29,7 @@
     <text x="360" y="182" text-anchor="end" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="600" fill="#8B7AA8">0 forks</text>
     <rect x="386" y="138" width="170" height="60" rx="12" fill="#FAF7FF" stroke="#E0D2F8" stroke-width="1.2"/>
     <text x="400" y="160" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#6B5B83">Contributions (1Y)</text>
-    <text x="400" y="183" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#4C1D95">85</text>
+    <text x="400" y="183" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#4C1D95">87</text>
     <text x="542" y="182" text-anchor="end" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="600" fill="#8B7AA8">Last 365 days</text>
   <text x="24" y="210" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="500" fill="#8B7AA8">Source: GitHub REST API (public data only) · Updated 2027-01-01 UTC</text>
 </svg>

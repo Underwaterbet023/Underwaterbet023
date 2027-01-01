@@ -11,11 +11,11 @@
   
     <rect x="22" y="66" width="170" height="60" rx="12" fill="#FAF7FF" stroke="#E0D2F8" stroke-width="1.2"/>
     <text x="36" y="88" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#6B5B83">Public Repositories</text>
-    <text x="36" y="111" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#4C1D95">19</text>
+    <text x="36" y="111" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#4C1D95">22</text>
     <text x="178" y="110" text-anchor="end" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="600" fill="#8B7AA8">Owner repos</text>
     <rect x="204" y="66" width="170" height="60" rx="12" fill="#FAF7FF" stroke="#E0D2F8" stroke-width="1.2"/>
     <text x="218" y="88" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#6B5B83">Total Stars</text>
-    <text x="218" y="111" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#4C1D95">3</text>
+    <text x="218" y="111" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#4C1D95">4</text>
     <text x="360" y="110" text-anchor="end" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="600" fill="#8B7AA8">Public repos</text>
     <rect x="386" y="66" width="170" height="60" rx="12" fill="#FAF7FF" stroke="#E0D2F8" stroke-width="1.2"/>
     <text x="400" y="88" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#6B5B83">Public PRs</text>
@@ -31,7 +31,7 @@
     <text x="360" y="182" text-anchor="end" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="600" fill="#8B7AA8">0 forks</text>
     <rect x="386" y="138" width="170" height="60" rx="12" fill="#FAF7FF" stroke="#E0D2F8" stroke-width="1.2"/>
     <text x="400" y="160" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#6B5B83">Contributions (1Y)</text>
-    <text x="400" y="183" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#4C1D95">85</text>
+    <text x="400" y="183" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#4C1D95">87</text>
     <text x="542" y="182" text-anchor="end" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="600" fill="#8B7AA8">Last 365 days</text>
   <text x="24" y="210" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="500" fill="#8B7AA8">Source: GitHub REST API (public data only) · Updated 2027-01-01 UTC</text>
 </g>
@@ -47,24 +47,24 @@
   <text x="556" y="38" text-anchor="end" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#6B5B83">Public non-fork repos (by bytes)</text>
   <line x1="22" y1="52" x2="558" y2="52" stroke="#EDE2FF" stroke-width="1.2"/>
   <rect x="24" y="66" width="532" height="16" rx="8" fill="#F1EAFE"/>
-  <g clip-path="url(#langBarClip)"><rect x="24.0" y="66" width="363.6" height="16" fill="#8B5CF6"/><rect x="387.6" y="66" width="161.6" height="16" fill="#EC4899"/><rect x="549.2" y="66" width="4.0" height="16" fill="#3B82F6"/><rect x="553.2" y="66" width="3.0" height="16" fill="#7C3AED"/><rect x="556.2" y="66" width="3.0" height="16" fill="#F59E0B"/></g>
+  <g clip-path="url(#langBarClip)"><rect x="24.0" y="66" width="361.6" height="16" fill="#8B5CF6"/><rect x="385.6" y="66" width="160.7" height="16" fill="#EC4899"/><rect x="546.3" y="66" width="5.6" height="16" fill="#3B82F6"/><rect x="551.9" y="66" width="3.0" height="16" fill="#7C3AED"/><rect x="554.9" y="66" width="3.0" height="16" fill="#F59E0B"/></g>
   
     <circle cx="30" cy="108" r="5.5" fill="#8B5CF6"/>
     <text x="44" y="112" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#241747">HTML</text>
-    <text x="276" y="112" text-anchor="end" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#4C1D95">68.34%</text>
+    <text x="276" y="112" text-anchor="end" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#4C1D95">67.97%</text>
     <text x="214" y="112" text-anchor="end" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#8B7AA8">364.0 MB</text>
     <circle cx="306" cy="108" r="5.5" fill="#EC4899"/>
     <text x="320" y="112" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#241747">Jupyter Notebook</text>
-    <text x="552" y="112" text-anchor="end" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#4C1D95">30.38%</text>
+    <text x="552" y="112" text-anchor="end" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#4C1D95">30.21%</text>
     <text x="490" y="112" text-anchor="end" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#8B7AA8">161.8 MB</text>
     <circle cx="30" cy="139" r="5.5" fill="#3B82F6"/>
     <text x="44" y="143" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#241747">TypeScript</text>
-    <text x="276" y="143" text-anchor="end" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#4C1D95">0.75%</text>
-    <text x="214" y="143" text-anchor="end" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#8B7AA8">4.0 MB</text>
+    <text x="276" y="143" text-anchor="end" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#4C1D95">1.05%</text>
+    <text x="214" y="143" text-anchor="end" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#8B7AA8">5.6 MB</text>
     <circle cx="306" cy="139" r="5.5" fill="#7C3AED"/>
     <text x="320" y="143" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#241747">Python</text>
-    <text x="552" y="143" text-anchor="end" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#4C1D95">0.23%</text>
-    <text x="490" y="143" text-anchor="end" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#8B7AA8">1.2 MB</text>
+    <text x="552" y="143" text-anchor="end" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#4C1D95">0.46%</text>
+    <text x="490" y="143" text-anchor="end" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#8B7AA8">2.4 MB</text>
     <circle cx="30" cy="170" r="5.5" fill="#F59E0B"/>
     <text x="44" y="174" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#241747">JavaScript</text>
     <text x="276" y="174" text-anchor="end" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#4C1D95">0.23%</text>
